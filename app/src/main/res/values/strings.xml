@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">EV Charging Finder</string>
+    
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="grant">Grant</string>
+    <string name="open_settings">Open Settings</string>
+    
+    <!-- Main Activity -->
+    <string name="my_location">My Location</string>
+    <string name="toggle_view">Toggle View</string>
+    <string name="no_stations_found">No charging stations found nearby</string>
+    
+    <!-- Station Details -->
+    <string name="address">Address</string>
+    <string name="status">Status</string>
+    <string name="charger_types">Charger Types</string>
+    <string name="dc_fast">DC Fast</string>
+    <string name="level_2">Level 2</string>
+    <string name="level_1">Level 1</string>
+    <string name="navigate">Navigate</string>
+    <string name="call">Call</string>
+    <string name="share">Share</string>
+    <string name="charger_type">Charger Type</string>
+    <string name="distance_away">%s away</string>
+    <string name="unknown_station">Unknown Station</string>
+    <string name="status_unknown">Status Unknown</string>
+    <string name="connectors">Connectors: %s</string>
+    <string name="facility">Facility: %s</string>
+    <string name="check_out_station">Check out this EV charging station:</string>
+    <string name="share_station">Share Station</string>
+    <string name="no_phone_available">Phone number not available</string>
+    <string name="error_invalid_coordinates">Invalid coordinates</string>
+    
+    <!-- Permissions -->
+    <string name="location_permission_title">Location Permission Required</string>
+    <string name="location_permission_message">This app needs access to your location to find nearby EV charging stations.</string>
+    <string name="permission_denied_title">Permission Denied</string>
+    <string name="permission_denied_message">Location permission is required to find nearby charging stations. Please enable it in app settings.</string>
+    <string name="permission_granted">Location permission granted</string>
+    <string name="use_manual_search">You can manually search for charging stations</string>
+    
+    <!-- Menu -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_settings">Settings</string>
+    
+    <!-- AdMob -->
+    <string name="admob_banner_id">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial_id">ca-app-pub-3940256099942544/1033173712</string>
+</resources>

@@ -1,0 +1,13 @@
+## This file should be named local.properties (copy this template)
+## Add your API keys here:
+
+# Google Maps API Key
+# Get it from: https://console.cloud.google.com/
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY_HERE
+
+# RapidAPI Key for EV Charge Finder
+# Get it from: https://rapidapi.com/
+RAPID_API_KEY=2c482e59eemsh84b3ee988562f35p1da2bfjsn9d541cf8e4f8
+
+# AdMob App ID (Optional - uses test ads by default)
+ADMOB_APP_ID=ca-app-pub-3940256099942544~3347511713
