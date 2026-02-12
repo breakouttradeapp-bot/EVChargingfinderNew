@@ -283,3 +283,4 @@ For issues and questions:
 ---
 Built with ❤️ using Kotlin & Android
 >>>>>>> 5d2ff0b (Initial working Android build - EV Charging Finder)
+# EVChargingfinderNew
